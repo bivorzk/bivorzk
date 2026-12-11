@@ -8,7 +8,7 @@
 
 ### Tech I work with
 
-`Rust` · `C++` · `JavaScript / TypeScript` · `Node.js` · `React` · `MongoDB` · `Redis` · `Win32` · `egui` · `OpenCV`
+`Rust` · `C/C++` · `JavaScript / TypeScript` · `Node.js` · `React` · `MongoDB` · `Redis` 
 
 ---
 

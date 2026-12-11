@@ -9,15 +9,3 @@
 ### Tech I work with
 
 `Rust` · `C/C++` · `JavaScript / TypeScript` · `Node.js` · `React` · `MongoDB` · `Redis` 
-
----
-
-### Currently
-
-- Studying **Computer Science Engineering (BSc)** at Széchenyi István University (starting 2026/2027)
-- Graduated as **Software Developer & Tester Technician** (EQF Level 5) — final exam: **94%**
-- Building desktop tools and systems experiments in Rust & C++
-
----
-
-<!-- Profile Views -->

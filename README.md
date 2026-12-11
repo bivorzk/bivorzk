@@ -3,7 +3,6 @@
 **Full-stack & systems developer** from Győr, Hungary.  
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-kbalazs.dev-0A66C2?style=flat&logo=google-chrome&logoColor=white)](https://kbalazs.dev)
-[![GitHub](https://img.shields.io/badge/GitHub-bivorzk-181717?style=flat&logo=github)](https://github.com/bivorzk)
 <img src="https://komarev.com/ghpvc/?username=bivorzk&label=Profile%20views&color=0e75b6&style=flat" alt="bivorzk"/>
 ---
 

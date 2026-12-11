@@ -8,4 +8,4 @@
 
 ### Tech I work with
 
-`Rust` · `C/C++` · `JavaScript / TypeScript` · `Node.js` · `React` · `MongoDB` · `Redis` 
+![Rust](https://skillicons.dev/icons?i=rust,cpp,ts,js,nodejs,react,mongodb,redis)
